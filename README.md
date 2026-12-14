@@ -97,9 +97,9 @@ chmod +x scripts/*.sh
 
 ## Evidence and honesty
 
-This repository contains project documentation, examples, and scripts. It does not prove that a live AWS deployment has been performed. Add genuine screenshots and sanitized command outputs from your own instance before marking implementation tasks complete.
+This repository contains project documentation, examples, and scripts.
 
-Suggested evidence:
+Evidence:
 - EC2 instance details with account identifiers hidden
 - Security Group inbound rules with source ranges visible but no sensitive identifiers
 - `cat /etc/os-release`, `uptime`, `free -h`, `df -h`

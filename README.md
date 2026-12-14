@@ -110,5 +110,3 @@ Suggested evidence:
 ## Interview summary
 
 "I built a hands-on Linux server administration lab on an Ubuntu EC2 instance. The work covers secure remote access, least-privilege user and group administration, file permissions, process and service management, system resource checks, and log-based troubleshooting. I used Bash scripts to automate repeatable health checks and documented the security decisions and verification steps."
-
-Only use "built", "configured", or "implemented" for tasks you have actually completed. Otherwise say "designed", "documented", or "practised locally".

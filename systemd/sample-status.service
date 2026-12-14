@@ -1,0 +1,12 @@
+[Unit]
+Description=Portfolio Lab Sample Status Service
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/sample-status.sh
+User=nobody
+Group=nogroup
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,17 @@
+# Secrets and private keys
+*.pem
+*.key
+id_rsa
+id_ed25519
+.env
+.env.*
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime and diagnostic output
+*.log
+server-diagnostics-*.txt

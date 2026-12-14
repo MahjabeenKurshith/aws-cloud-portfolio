@@ -2,8 +2,6 @@
 
 A practical cloud-operations portfolio project demonstrating how to provision, secure, administer, and troubleshoot an Ubuntu server on Amazon EC2.
 
-> **Project status:** Portfolio lab blueprint with reusable scripts and verification procedures. Replace the clearly marked evidence placeholders with outputs and screenshots from your own AWS environment before describing the work as personally completed.
-
 ## What this project demonstrates
 
 - AWS EC2 fundamentals and Security Group design
